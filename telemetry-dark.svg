@@ -1,0 +1,44 @@
+<svg width="360" height="310" viewBox="0 0 360 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .card { fill: #0E0E11; stroke: #27272A; stroke-width: 1; }
+    .divider { stroke: #1F1F23; stroke-width: 1; }
+    .kicker { font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-size: 10px; fill: #71717A; letter-spacing: 1.4px; }
+    .stat-num { font-family: -apple-system, BlinkMacSystemFont, 'Inter', sans-serif; font-weight: 700; font-size: 26px; fill: #FAFAFA; }
+    .stat-lbl { font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-size: 10px; fill: #A1A1AA; }
+    .chip { fill: #16161A; stroke: #27272A; }
+    .chip-txt { font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-size: 11px; fill: #E4E4E7; }
+    .role { font-family: -apple-system, BlinkMacSystemFont, 'Inter', sans-serif; font-size: 13px; fill: #D4D4D8; font-weight: 500; }
+  </style>
+
+  <rect width="360" height="310" rx="14" class="card" />
+  <text x="24" y="32" class="kicker">02 // TELEMETRY &amp; TOOLKIT</text>
+  <line x1="0" y1="48" x2="360" y2="48" class="divider" />
+
+  
+  <text x="24" y="84" class="stat-num">20+</text>
+  <text x="24" y="102" class="stat-lbl">SHIPPED BUILDS</text>
+
+  <text x="145" y="84" class="stat-num">+80%</text>
+  <text x="145" y="102" class="stat-lbl">PEAK ENGAGEMENT</text>
+
+  <text x="265" y="84" class="stat-num">03</text>
+  <text x="265" y="102" class="stat-lbl">PLATFORMS</text>
+
+  <line x1="24" y1="120" x2="336" y2="120" class="divider" />
+
+  
+  <text x="24" y="144" class="kicker">CURRENTLY</text>
+  <text x="24" y="165" class="role">Frontend Dev @ Softigital + Freelance</text>
+
+  <line x1="24" y1="184" x2="336" y2="184" class="divider" />
+
+  
+  <text x="24" y="208" class="kicker">CORE STACK</text>
+  <rect x="24" y="220" width="66" height="24" rx="6" class="chip" /><text x="57" y="236" text-anchor="middle" class="chip-txt">React</text>
+  <rect x="98" y="220" width="76" height="24" rx="6" class="chip" /><text x="136" y="236" text-anchor="middle" class="chip-txt">Next.js</text>
+  <rect x="182" y="220" width="94" height="24" rx="6" class="chip" /><text x="229" y="236" text-anchor="middle" class="chip-txt">TypeScript</text>
+
+  <rect x="24" y="254" width="64" height="24" rx="6" class="chip" /><text x="56" y="270" text-anchor="middle" class="chip-txt">Vue 3</text>
+  <rect x="96" y="254" width="110" height="24" rx="6" class="chip" /><text x="151" y="270" text-anchor="middle" class="chip-txt">React Native</text>
+  <rect x="214" y="254" width="84" height="24" rx="6" class="chip" /><text x="256" y="270" text-anchor="middle" class="chip-txt">Tailwind</text>
+</svg>
