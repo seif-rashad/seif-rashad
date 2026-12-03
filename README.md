@@ -9,27 +9,22 @@
   </picture>
 </a>
 
-<!-- ROW 2: TWO-COLUMN BENTO (LIVE TELEMETRY + SELECTED SHIPS) -->
-<table>
-  <tr>
-    <td width="42%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./telemetry-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./telemetry-light.svg" />
-        <img alt="Telemetry & Stack" src="./telemetry-dark.svg" width="100%" />
-      </picture>
-    </td>
-    <td width="58%" valign="top">
-      <a href="https://seifrashad.dev">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./work-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./work-light.svg" />
-          <img alt="Selected Work" src="./work-dark.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<!-- ROW 2: BORDERLESS TWO-COLUMN BENTO -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./telemetry-light.svg" />
+    <img alt="Telemetry & Stack" src="./telemetry-dark.svg" width="41.2%" align="top" />
+  </picture>
+  &nbsp;
+  <a href="https://seifrashad.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./work-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./work-light.svg" />
+      <img alt="Selected Work" src="./work-dark.svg" width="57.2%" align="top" />
+    </picture>
+  </a>
+</p>
 
 <!-- ROW 3: MINIMAL FOOTER LINKS -->
 <p>
