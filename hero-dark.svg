@@ -24,9 +24,9 @@
 
   
   <text x="56" y="33" class="kicker">INDEX // 01 — FRONTEND ENGINEER</text>
-  <rect x="656" y="16" width="168" height="24" rx="12" fill="#141418" stroke="#27272A" />
-  <circle cx="672" cy="28" r="4" class="dot" />
-  <text x="684" y="32" class="badge-text">OPEN TO NEW WORK</text>
+  <rect x="670" y="16" width="135" height="24" rx="12" fill="#141418" stroke="#27272A" />
+  <circle cx="684" cy="28" r="4" class="dot" />
+  <text x="696" y="32" class="badge-text">OPEN TO NEW WORK</text>
 
   
   <text x="56" y="118" class="name">Seif Rashad</text>
