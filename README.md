@@ -2,6 +2,11 @@
 
 <!-- ROW 1: FULL-WIDTH ARCHITECTURAL HERO -->
 
+<a href="https://seifrashad.dev">
+  <picture>
+    <img alt="Seif Rashad" src="./hero-dark.svg" width="100%" />
+  </picture>
+</a>
 
 <!-- ROW 2: BORDERLESS TWO-COLUMN BENTO -->
 <p>
